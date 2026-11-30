@@ -3,7 +3,7 @@ title: Texas Journeyman Plumber Complete Package (2026)
 url: https://passyourtexascontractorexam.com/journeyman-plumber/complete-package-2026/
 updated: 2026-11-30
 site: Pass Your Texas Contractor Exam
-description: Complete Package for the Texas Journeyman Plumber exam: the books, tabs and course together. $344.99. One-click checkout.
+description: Complete Package for the Texas Journeyman Plumber exam: the books, tabs and course together. $354.99. One-click checkout.
 ---
 
 [All licenses](https://passyourtexascontractorexam.com/) /[Texas plumbing licenses](https://passyourtexascontractorexam.com/#plumbing) /[Journeyman Plumber](https://passyourtexascontractorexam.com/journeyman-plumber/) /Complete Package
@@ -12,9 +12,9 @@ Journeyman Plumber · Complete Package
 
 # 2026 Texas Journeyman Plumber Exam Complete Books, Tabs & Course Package
 
-The 2026 Texas Journeyman Plumber Exam Complete Books, Tabs & Course Package is the books, tabs and course together for the Journeyman Plumber exam (Texas), at $344.99, 14% off the $400 list price. Books ship from our fulfillment center; online parts arrive by email. Buy now goes straight to secure checkout at 1 Exam Prep.
+The 2026 Texas Journeyman Plumber Exam Complete Books, Tabs & Course Package is the books, tabs and course together for the Journeyman Plumber exam (Texas), at $354.99, 21% off the $450 list price. Books ship from our fulfillment center; online parts arrive by email. Buy now goes straight to secure checkout at 1 Exam Prep.
 
-$344.99 (was $400) Save 14% [Buy now, go to checkout](https://1examprep.com/cart/45745368694841:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com)
+$354.99 (was $450) Save 21% [Buy now, go to checkout](https://1examprep.com/cart/45745368694841:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online parts arrive by email
@@ -22,7 +22,7 @@ $344.99 (was $400) Save 14% [Buy now, go to checkout](https://1examprep.com/cart
 
 ## Key takeaways
 
-- Complete Package: $344.99, down from $400.
+- Complete Package: $354.99, down from $450.
 - For the Journeyman Plumber exam; the books, tabs and course together.
 - The written exam has 100 items in 120 minutes and costs $68.50 at Pearson VUE; the practical has 6 items in 240 minutes.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
@@ -35,7 +35,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Written for the Journeyman Plumber exam
 - Books ship from our fulfillment center; online parts arrive by email
 
-The Complete Package costs $344.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
+The Complete Package costs $354.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
 
 ## About this Journeyman Plumber package
 
@@ -98,11 +98,12 @@ Take your preparation to the next level with guided instruction and real exam si
 - Mobile-Friendly Access (iOS & Android)
 - Study anytime, anywhere
 
-### 🧠 200 Flash Cards for Fast Recall
+### 🧠 150 Flash Cards + Cram Sheet for Fast Recall
 
 Reinforce key concepts and improve retention with targeted review tools.
 
 - Based on real and simulated exam questions
+- Double Sided Cram Sheet to help prepare you for the exam
 - Ideal for quick study sessions
 - Perfect for memorizing formulas, definitions, and code references
 
@@ -159,7 +160,7 @@ The Journeyman Plumber license comes from the Texas State Board of Plumbing Exam
 
 ### How much is the 2026 Texas Journeyman Plumber Exam Complete Books, Tabs & Course Package?
 
-$344.99. The price at checkout is the one that applies, and it is shown before you pay.
+$354.99. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

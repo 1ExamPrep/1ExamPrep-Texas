@@ -76,7 +76,7 @@ Study Guide and Flash Cards
 
 The study guide with practice exams plus flash cards.
 
-$99.95 (was $125) Save 20%  to $309.95
+$109.95 (was $125) Save 12%  to $319.95
 [Buy now](https://1examprep.com/cart/45947350089785:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/)
 
 Study Guide
@@ -92,7 +92,7 @@ Study Guide
 
 The printed study guide with practice exams.
 
-$59.95 (was $70) Save 14%  to $144.95
+$59.95 (was $70) Save 14%  to $154.95
 [Buy now](https://1examprep.com/cart/45899853463609:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-2026/)
 
 Book Package
@@ -333,7 +333,7 @@ Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | Price
 [Online Exam Prep Course](https://passyourtexascontractorexam.com/journeyman-electrician/online-course/) | $295
-[Study Guide and Flash Cards](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) 2026 | $99.95
+[Study Guide and Flash Cards](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) 2026 | $109.95
 [Study Guide](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-2023/) 2023 | $59.95
 [Study Guide](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-2026/) 2026 | $59.95
 [Book Package](https://passyourtexascontractorexam.com/journeyman-electrician/book-package/) | $165
@@ -384,7 +384,7 @@ The Study Guide at $59.95 is the lightest way into the Journeyman Electrician ex
 
 ### How much does Journeyman Electrician exam prep cost?
 
-Journeyman Electrician exam prep runs from $59.95 to $1,065 across 32 options: Online Exam Prep Course $295; Study Guide and Flash Cards $99.95; Study Guide $59.95; Study Guide $59.95; Book Package $165; Study Guide + NEC with Tabs $240; and 26 more.
+Journeyman Electrician exam prep runs from $59.95 to $1,065 across 32 options: Online Exam Prep Course $295; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; Book Package $165; Study Guide + NEC with Tabs $240; and 26 more.
 
 ### Is the Journeyman Electrician exam open book?
 

@@ -3,7 +3,7 @@ title: Texas Master Electrician Study Guide and Flash Cards (2026)
 url: https://passyourtexascontractorexam.com/master-electrician/study-guide-flash-cards-2026/
 updated: 2026-11-30
 site: Pass Your Texas Contractor Exam
-description: Study Guide and Flash Cards for the Texas Master Electrician exam: the study guide with practice exams plus flash cards. $99.95. One-click checkout.
+description: Study Guide and Flash Cards for the Texas Master Electrician exam: the study guide with practice exams plus flash cards. $109.95. One-click checkout.
 ---
 
 [All licenses](https://passyourtexascontractorexam.com/) /[Texas electrician licenses](https://passyourtexascontractorexam.com/#electrical) /[Master Electrician](https://passyourtexascontractorexam.com/master-electrician/) /Study Guide and Flash Cards
@@ -12,9 +12,9 @@ Master Electrician · Study Guide and Flash Cards
 
 # 2026 Texas Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-The 2026 Texas Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams is the study guide with practice exams plus flash cards for the Master Electrician exam (Texas), at $99.95, 20% off the $125 list price. Books ship from our fulfillment center, 1 Exam Prep.
+The 2026 Texas Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams is the study guide with practice exams plus flash cards for the Master Electrician exam (Texas), at $109.95, 12% off the $125 list price. Books ship from our fulfillment center, 1 Exam Prep.
 
-$99.95 (was $125) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/45958987317305:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com)
+$109.95 (was $125) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/45958987317305:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,7 +22,7 @@ $99.95 (was $125) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/
 
 ## Key takeaways
 
-- Study Guide and Flash Cards: $99.95, down from $125.
+- Study Guide and Flash Cards: $109.95, down from $125.
 - For the Master Electrician exam; the study guide with practice exams plus flash cards.
 - The PSI exam has two portions: 75 NEC knowledge items in 150 minutes and 33 calculation items in 170 minutes.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
@@ -34,9 +34,9 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Study Guide and Flash Cards: the study guide with practice exams plus flash cards
 - Written for the Master Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $99.95 to $309.95, chosen above before checkout
+- Options from $109.95 to $319.95, chosen above before checkout
 
-The Study Guide and Flash Cards costs $99.95 to $309.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide and Flash Cards costs $109.95 to $319.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
 **Options at checkout:** Flash Card Combo; Flash Card Combo + Online Course [$50]; Flash Card Combo + Online Course + NEC Book [$210]. Pick one above and the price updates.
 
@@ -56,12 +56,12 @@ The Texas Master Electrician exam is administered by PSI after TDLR approves the
 
 ### What You Get
 
-- **2026 Texas Master Electrician Exam Prep and Study Guide:** A structured review resource designed to support Texas Master Electrician exam preparation.
-- **Flash Card Combo:** A convenient review tool for electrical theory, formulas, definitions, NEC topics, Texas master exam concepts, calculations, and exam-style recall.
-- **12 Practice Exams:** Multiple practice exams designed to help you build familiarity with Texas Master Electrician exam-style questions.
-- **2 Full Final Exams:** Final exam-style practice to help you evaluate readiness after completing a broader review.
-- **Practice-Based Study Structure:** A preparation format that helps you identify weak areas, review missed topics, and improve through repetition.
-- **2026 NEC-Based Review:** Study support built around the 2026 National Electrical Code foundation stated in this product title.
+- **2026 Texas Master Electrician Exam Prep and Practice Exams:** A focused study guide and practice exam resource for Texas master electrician exam preparation.
+- **12 Practice Exams:** Multiple exam-style practice sets designed to help students build repetition, improve pacing, and identify weak areas.
+- **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
+- **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
+- **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
+- **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
 ### Exam Details
 
@@ -264,7 +264,7 @@ The Master Electrician exam is a TDLR license exam given by PSI. TDLR approves y
 
 ### How much is the 2026 Texas Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 P?
 
-$99.95 to $309.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$109.95 to $319.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

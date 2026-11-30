@@ -34,11 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Study Guide: the printed study guide with practice exams
 - Written for the Journeyman Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $59.95 to $144.95, chosen above before checkout
+- Options from $59.95 to $154.95, chosen above before checkout
 
-The Study Guide costs $59.95 to $144.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide costs $59.95 to $154.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Study Guide; Study Guide + Flash Cards [+$40]; Study Guide + Online Course [+$50]; Study Guide + Online Course + Flash Cards [+$85]. Pick one above and the price updates.
+**Options at checkout:** Study Guide; Study Guide + Flash Cards + Cram Sheet [+$50]; Study Guide + Online Course [+$50]; Study Guide + Online Course + Flash Cards + Cram Sheet [+$95]. Pick one above and the price updates.
 
 ## About this Journeyman Electrician package
 
@@ -174,7 +174,7 @@ The Journeyman Electrician exam is a TDLR license exam given by PSI. TDLR approv
 
 ## Other Journeyman Electrician options
 
-[**Online Exam Prep Course** Texas Journeyman Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/journeyman-electrician/online-course/) · [**Study Guide and Flash Cards** 2026 Texas Journeyman Electrician Exam Prep and Study Guide … $99.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Texas 2023 Journeyman Electrician Exam Prep and Study Guide:… $59.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Book Package** Texas Journeyman Electrician Book Package $165](https://passyourtexascontractorexam.com/journeyman-electrician/book-package/) · [**Study Guide + NEC with Tabs** Texas 2023 Journeyman Electrician Study Guide & National Ele… $240](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023-2/) · [**Study Guide + NEC with Tabs** 2023 Texas Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023/) · [**Study Guide + NEC with Tabs** 2026 Texas Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2026/) · [**Study Guide + Calculations + NEC** 2023 Texas Journeyman Electrician + Electrician Calculations… $279.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-calculations-nec-2023/) [Compare every Journeyman Electrician package →](https://passyourtexascontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourtexascontractorexam.com/)
+[**Online Exam Prep Course** Texas Journeyman Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/journeyman-electrician/online-course/) · [**Study Guide and Flash Cards** 2026 Texas Journeyman Electrician Exam Prep and Study Guide … $109.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Texas 2023 Journeyman Electrician Exam Prep and Study Guide:… $59.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Book Package** Texas Journeyman Electrician Book Package $165](https://passyourtexascontractorexam.com/journeyman-electrician/book-package/) · [**Study Guide + NEC with Tabs** Texas 2023 Journeyman Electrician Study Guide & National Ele… $240](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023-2/) · [**Study Guide + NEC with Tabs** 2023 Texas Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023/) · [**Study Guide + NEC with Tabs** 2026 Texas Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2026/) · [**Study Guide + Calculations + NEC** 2023 Texas Journeyman Electrician + Electrician Calculations… $279.95](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-calculations-nec-2023/) [Compare every Journeyman Electrician package →](https://passyourtexascontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourtexascontractorexam.com/)
 
 ### More texas electrician licenses
 [Master Electrician](https://passyourtexascontractorexam.com/master-electrician/) · [Master Electrician and Electrical Contractor](https://passyourtexascontractorexam.com/master-electrician-contractor/) · [Residential Wireman](https://passyourtexascontractorexam.com/residential-wireman/) · [Maintenance Electrician](https://passyourtexascontractorexam.com/maintenance-electrician/) · [Journeyman Sign Electrician](https://passyourtexascontractorexam.com/journeyman-sign-electrician/) · [Texas exam FAQ](https://passyourtexascontractorexam.com/faq/) · [Study tips](https://passyourtexascontractorexam.com/blog/)
@@ -183,7 +183,7 @@ The Journeyman Electrician exam is a TDLR license exam given by PSI. TDLR approv
 
 ### How much is the Texas 2026 Journeyman Electrician Exam Prep and Study Guide: 12 Practice Exams +?
 
-$59.95 to $144.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$59.95 to $154.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

@@ -56,16 +56,16 @@ Study Guide and Online Course
 
 The study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45745371086905:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-online-course-2026/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291212578873:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-online-course-2026/)
 
 Study Guide
 [2026 Texas Journeyman Plumber Exam Prep Study Guide](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-2026/)
 
 The printed study guide with practice exams.
 
-$59.99 (was $79) Save 24%
-[Buy now](https://1examprep.com/cart/45745373249593:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-2026/)
+$59.99 (was $79) Save 24%  to $119.99
+[Buy now](https://1examprep.com/cart/51289899106361:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-2026/)
 
 Book Package
 [Texas Journeyman Plumber Book Package](https://passyourtexascontractorexam.com/journeyman-plumber/book-package/)
@@ -80,7 +80,7 @@ Complete Package
 
 The books, tabs and course together.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745368694841:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-plumber/complete-package-2026/)
 
 Ultimate Exam Prep Package
@@ -139,7 +139,7 @@ Option | What you get | Price
 [Study Guide and Online Course](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-online-course-2026/) | the study guide plus the online course | $119.99
 [Study Guide](https://passyourtexascontractorexam.com/journeyman-plumber/study-guide-2026/) | the printed study guide with practice exams | $59.99
 [Book Package](https://passyourtexascontractorexam.com/journeyman-plumber/book-package/) | the reference books the exam is written to, new and unmarked | $545
-[Complete Package](https://passyourtexascontractorexam.com/journeyman-plumber/complete-package-2026/) | the books, tabs and course together | $344.99
+[Complete Package](https://passyourtexascontractorexam.com/journeyman-plumber/complete-package-2026/) | the books, tabs and course together | $354.99
 [Ultimate Exam Prep Package](https://passyourtexascontractorexam.com/journeyman-plumber/ultimate-package-2021/) | the complete exam prep package | $325
 [Exam Prep Package](https://passyourtexascontractorexam.com/journeyman-plumber/exam-prep-package-2021/) | an exam prep package | $175
 [Online Exam Prep Course](https://passyourtexascontractorexam.com/journeyman-plumber/online-course-2021-any-state/) (any state) | an online course with practice exams you can take on a phone or laptop | $195.95
@@ -166,7 +166,7 @@ The Study Guide at $59.95 is the lightest way into the Journeyman Plumber exam: 
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $59.95 to $545 across 10 options: Study Guide and Online Course $119.99; Study Guide $59.99; Book Package $545; Complete Package $344.99; Ultimate Exam Prep Package $325; Exam Prep Package $175; and 4 more.
+Journeyman Plumber exam prep runs from $59.95 to $545 across 10 options: Study Guide and Online Course $119.99; Study Guide $59.99; Book Package $545; Complete Package $354.99; Ultimate Exam Prep Package $325; Exam Prep Package $175; and 4 more.
 
 ### Is the Journeyman Plumber exam open book?
 

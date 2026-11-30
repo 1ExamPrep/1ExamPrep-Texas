@@ -56,7 +56,7 @@ Study Guide and Flash Cards
 
 The study guide with practice exams plus flash cards.
 
-$99.95 (was $125) Save 20%  to $309.95
+$109.95 (was $125) Save 12%  to $319.95
 [Buy now](https://1examprep.com/cart/45958987317305:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/master-electrician/study-guide-flash-cards-2026/)
 
 Study Guide
@@ -252,7 +252,7 @@ $129.95 (was $145) Save 10%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | Price
-[Study Guide and Flash Cards](https://passyourtexascontractorexam.com/master-electrician/study-guide-flash-cards-2026/) 2026 | $99.95
+[Study Guide and Flash Cards](https://passyourtexascontractorexam.com/master-electrician/study-guide-flash-cards-2026/) 2026 | $109.95
 [Study Guide](https://passyourtexascontractorexam.com/master-electrician/study-guide-2023/) 2023 | $59.95
 [Study Guide](https://passyourtexascontractorexam.com/master-electrician/study-guide-2026/) 2026 | $59.95
 [Study Guide + NEC with Tabs](https://passyourtexascontractorexam.com/master-electrician/study-guide-nec-tabs-2020/) 2020 | $240
@@ -295,7 +295,7 @@ The Study Guide at $59.95 is the lightest way into the Master Electrician exam: 
 
 ### How much does Master Electrician exam prep cost?
 
-Master Electrician exam prep runs from $59.95 to $499.95 across 23 options: Study Guide and Flash Cards $99.95; Study Guide $59.95; Study Guide $59.95; Study Guide + NEC with Tabs $240; Study Guide + NEC with Tabs $240; Study Guide + NEC with Tabs $249.95; and 17 more.
+Master Electrician exam prep runs from $59.95 to $499.95 across 23 options: Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; Study Guide + NEC with Tabs $240; Study Guide + NEC with Tabs $240; Study Guide + NEC with Tabs $249.95; and 17 more.
 
 ### Is the Master Electrician exam open book?
 
