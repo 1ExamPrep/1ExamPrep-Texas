@@ -1,7 +1,7 @@
 ---
 title: Best Study Materials for Texas City Contractor Exams | Cost
 url: https://passyourtexascontractorexam.com/blog/best-study-materials-city-contractor-exams-texas/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your Texas Contractor Exam
 description: Discover the best study materials for city contractor exams in Houston and Dallas, including costs, content, and how to get the best value for your prep.
 ---
@@ -21,7 +21,7 @@ If you’re taking a city contractor exam in Texas, especially in Houston or Dal
 - Personalized support, exam application help, and business setup guidance add value but may raise costs.
 - Avoid hidden fees for printed code books or coaching by confirming exactly what’s included in the package.
 
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 ## What Study Materials Are Best for City Contractor Exams in Texas Cities Like Houston or Dallas? (Cost Guide)
 
@@ -149,6 +149,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+What Is Included in the Pass Your Texas Contract
+
+December 2, 2026 8 min read
+
+## What Is Included in the Pass Your Texas Contractor Exam Courses? A Step-by-Step Guide to What You’ll Get
+
+Preparing for your Texas contractor exam can feel like navigating a maze, but the Pass Your Texas Contractor Exam prep courses make the journey straightforward and manageable. These courses bundle everything needed to pass your exam and launch your contracting career, focusing on three main pillars:
+](https://passyourtexascontractorexam.com/blog/included-pass-your-texas-contractor-exam-courses/) · [
 
 November 26, 2026 11 min read
 
@@ -163,14 +171,7 @@ November 23, 2026 7 min read
 ## Texas Contractor License: 15 Questions People Ask, Answered
 
 Texas has no state general contractor license, but electricians, plumbers and A/C contractors are licensed by TDLR or TSBPE. Here are straight answers to the 15 questions Texans search most about getting licensed. Each answer is short, plain and checked against the official board and exam sources.
-](https://passyourtexascontractorexam.com/blog/texas-contractor-license-questions-answered/) · [
-
-November 18, 2026 9 min read
-
-## How Do I Apply for a Texas Contractor License After Passing the Exam?
-
-After passing your Texas contractor exam, the next big step is applying for your license, and understanding the costs and process is key to a smooth experience. You will usually pay an application fee that falls between $100 and $175 depending on your trade and whether you need a city-specific licen
-](https://passyourtexascontractorexam.com/blog/apply-texas-contractor-license-after-exam/)
+](https://passyourtexascontractorexam.com/blog/texas-contractor-license-questions-answered/)
 
 ---
 
