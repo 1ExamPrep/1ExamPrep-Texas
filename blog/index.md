@@ -1,7 +1,7 @@
 ---
 title: Texas Contractor Exam Blog: Study Tips and Rules
 url: https://passyourtexascontractorexam.com/blog/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your Texas Contractor Exam
 description: Study plans, Texas licensing rules and exam strategy for electrician, plumbing and A/C exams, from Pass Your Texas Contractor Exam.
 ---
@@ -15,24 +15,32 @@ Study plans, Texas licensing rules and exam strategy for electrician, plumbing, 
 
 ## Key takeaways
 
-- 6 posts so far, written for Texas electrician, plumbing and A/C candidates.
+- 7 posts so far, written for Texas electrician, plumbing and A/C candidates.
 - Topics: acr, electrical, plumbing, texas contractor license.
 - Exam prep for 40 Texas licenses, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyourtexascontractorexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## TSBPE Plumbing Exam Practice Tests: Your Ultimate Study Guide
+
+If you want to become a licensed plumber in Texas, passing the TSBPE plumbing exam is a must. This exam covers Texas plumbing codes from 2018: the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC). Candidates must be familiar with both codes because Texas law requires it. The exa
+
+December 4, 2026 10 min read
+](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/)
+[
+What Is Included in the Pass Your Texas Contract
+
+December 2, 2026 8 min read
+
 ## What Is Included in the Pass Your Texas Contractor Exam Courses? A Step-by-Step Guide to What You’ll Get
 
 Preparing for your Texas contractor exam can feel like navigating a maze, but the Pass Your Texas Contractor Exam prep courses make the journey straightforward and manageable. These courses bundle everything needed to pass your exam and launch your contracting career, focusing on three main pillars:
-
-December 2, 2026 8 min read
-](https://passyourtexascontractorexam.com/blog/included-pass-your-texas-contractor-exam-courses/)
-[
+](https://passyourtexascontractorexam.com/blog/included-pass-your-texas-contractor-exam-courses/) · [
 
 November 26, 2026 11 min read
 
@@ -142,7 +150,7 @@ Exam prep for every Texas electrician, plumbing, A/C and city license on this si
 - [TDLR air conditioning and refrigeration contractors](https://www.tdlr.texas.gov/acr/contractor-apply.htm)
 - [Texas State Board of Plumbing Examiners](https://tsbpe.texas.gov/license-types/journeyman)
 
-Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

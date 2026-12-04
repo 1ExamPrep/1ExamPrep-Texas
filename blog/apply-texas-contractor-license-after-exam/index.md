@@ -1,7 +1,7 @@
 ---
 title: How to Apply for Texas Contractor License After Passing Exam
 url: https://passyourtexascontractorexam.com/blog/apply-texas-contractor-license-after-exam/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your Texas Contractor Exam
 description: Learn the step-by-step process and costs to apply for your Texas contractor license after passing the exam, including city and state fees.
 ---
@@ -21,7 +21,7 @@ After passing your Texas contractor exam, the next big step is applying for your
 - Check official state and city licensing websites to confirm exact fees and potential fee waivers before applying.
 - Avoid unnecessary expenses by handling applications yourself unless third-party services deliver valuable extras.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 ## How Much Does It Cost to Apply for a Texas Contractor License After Passing the Exam?
 
@@ -143,6 +143,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+TSBPE Plumbing Exam Practice Tests: Your Ultimat
+
+December 4, 2026 10 min read
+
+## TSBPE Plumbing Exam Practice Tests: Your Ultimate Study Guide
+
+If you want to become a licensed plumber in Texas, passing the TSBPE plumbing exam is a must. This exam covers Texas plumbing codes from 2018: the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC). Candidates must be familiar with both codes because Texas law requires it. The exa
+](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/) · [
 What Is Included in the Pass Your Texas Contract
 
 December 2, 2026 8 min read
@@ -157,15 +165,7 @@ November 26, 2026 11 min read
 ## Is There a Difference Between Preparing for a Statewide vs City-Specific Contractor Exam in Texas?
 
 Contractor licensing in Texas involves navigating two main types of exams: statewide specialty trade exams and city-specific contractor exams. Statewide exams, such as those for electrical or plumbing licenses, are regulated by the Texas Department of Licensing and Regulation (TDLR) or the Texas Sta
-](https://passyourtexascontractorexam.com/blog/statewide-vs-city-contractor-exam-prep-texas/) · [
-Texas Contractor License: 15 Questions People As
-
-November 23, 2026 7 min read
-
-## Texas Contractor License: 15 Questions People Ask, Answered
-
-Texas has no state general contractor license, but electricians, plumbers and A/C contractors are licensed by TDLR or TSBPE. Here are straight answers to the 15 questions Texans search most about getting licensed. Each answer is short, plain and checked against the official board and exam sources.
-](https://passyourtexascontractorexam.com/blog/texas-contractor-license-questions-answered/)
+](https://passyourtexascontractorexam.com/blog/statewide-vs-city-contractor-exam-prep-texas/)
 
 ---
 
