@@ -35,11 +35,11 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 - Written for the Master Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
 - Written to the 2023 code cycle. Texas electrical exams have used the 2026 NEC since September 1, 2026, so pick a 2026 edition for a current exam.
-- Options from $249.95 to $339.95, chosen above before checkout
+- Options from $249.95 to $349.95, chosen above before checkout
 
-The Study Guide + NEC with Tabs costs $249.95 to $339.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide + NEC with Tabs costs $249.95 to $349.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Electrician Combo; Electrician Combo + Flash Cards [+$40]; Electrician Combo + Flash Cards + Online Course [+$90]. Pick one above and the price updates.
+**Options at checkout:** Electrician Combo; Electrician Combo + Flash Cards / Cram Sheet Combo [+$50]; Electrician Combo + Flash Cards / Cram Sheet + Online Course [+$100]. Pick one above and the price updates.
 
 ## About this Master Electrician package
 
@@ -233,7 +233,7 @@ The Master Electrician exam is a TDLR license exam given by PSI. TDLR approves y
 
 ### How much is the 2023 Texas Master Electrician Study Guide & National Electrical Code Combo with ?
 
-$249.95 to $339.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$249.95 to $349.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

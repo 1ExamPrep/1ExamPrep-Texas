@@ -116,7 +116,7 @@ Study Guide + NEC with Tabs
 
 The study guide, the national electrical code and tabs.
 
-$249.95 (was $280) Save 11%  to $339.95
+$249.95 (was $280) Save 11%  to $349.95
 [Buy now](https://1examprep.com/cart/46206973837369:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023/)
 
 Study Guide + NEC with Tabs
@@ -124,7 +124,7 @@ Study Guide + NEC with Tabs
 
 The study guide, the national electrical code and tabs.
 
-$249.95 (was $350) Save 29%  to $339.95
+$249.95 (was $350) Save 29%  to $349.95
 [Buy now](https://1examprep.com/cart/45967736340537:1?attributes%5BSite%5D=passyourtexascontractorexam.com&ref=passyourtexascontractorexam.com) · [Details](https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2026/)
 
 Study Guide + Calculations + NEC
