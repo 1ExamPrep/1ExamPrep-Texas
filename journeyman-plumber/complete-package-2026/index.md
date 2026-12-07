@@ -1,7 +1,7 @@
 ---
 title: Texas Journeyman Plumber Complete Package (2026)
 url: https://passyourtexascontractorexam.com/journeyman-plumber/complete-package-2026/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your Texas Contractor Exam
 description: Complete Package for the Texas Journeyman Plumber exam: the books, tabs and course together. $354.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $354.99 (was $450) Save 21% [Buy now, go to checkout](https://1examprep.com/cart
 - The written exam has 100 items in 120 minutes and costs $68.50 at Pearson VUE; the practical has 6 items in 240 minutes.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Package include?
 
@@ -188,7 +188,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [TSBPE master plumber license](https://tsbpe.texas.gov/licensing/master/)
 - [Pearson VUE: Texas plumbing exams](https://www.pearsonvue.com/us/en/tsbpe.html)
 
-Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 7, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
