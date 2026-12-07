@@ -15,7 +15,7 @@ Study plans, Texas licensing rules and exam strategy for electrician, plumbing, 
 
 ## Key takeaways
 
-- 7 posts so far, written for Texas electrician, plumbing and A/C candidates.
+- 8 posts so far, written for Texas electrician, plumbing and A/C candidates.
 - Topics: acr, electrical, plumbing, texas contractor license.
 - Exam prep for 40 Texas licenses, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
@@ -26,13 +26,21 @@ Most people who fail a licensing exam do not fail on knowledge. They run out of 
 [
 Latest
 
+## How to Prepare for Texas Air Conditioning & Refrigeration Practice Tests Like a Pro
+
+Getting ready to take the Texas Air Conditioning & Refrigeration Contractor exam requires focused preparation. This exam, administered by the Texas Department of Licensing and Regulation (TDLR), offers two license classes: Class A for large-scale equipment projects and Class B for smaller systems. K
+
+December 7, 2026 8 min read
+](https://passyourtexascontractorexam.com/blog/texas-air-conditioning-refrigeration-practice-tests/)
+[
+TSBPE Plumbing Exam Practice Tests: Your Ultimat
+
+December 4, 2026 10 min read
+
 ## TSBPE Plumbing Exam Practice Tests: Your Ultimate Study Guide
 
 If you want to become a licensed plumber in Texas, passing the TSBPE plumbing exam is a must. This exam covers Texas plumbing codes from 2018: the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC). Candidates must be familiar with both codes because Texas law requires it. The exa
-
-December 4, 2026 10 min read
-](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/)
-[
+](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/) · [
 What Is Included in the Pass Your Texas Contract
 
 December 2, 2026 8 min read

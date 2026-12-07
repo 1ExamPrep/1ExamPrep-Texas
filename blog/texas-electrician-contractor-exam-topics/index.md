@@ -130,6 +130,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+How to Prepare for Texas Air Conditioning & Refr
+
+December 7, 2026 8 min read
+
+## How to Prepare for Texas Air Conditioning & Refrigeration Practice Tests Like a Pro
+
+Getting ready to take the Texas Air Conditioning & Refrigeration Contractor exam requires focused preparation. This exam, administered by the Texas Department of Licensing and Regulation (TDLR), offers two license classes: Class A for large-scale equipment projects and Class B for smaller systems. K
+](https://passyourtexascontractorexam.com/blog/texas-air-conditioning-refrigeration-practice-tests/) · [
 TSBPE Plumbing Exam Practice Tests: Your Ultimat
 
 December 4, 2026 10 min read
@@ -145,14 +153,7 @@ December 2, 2026 8 min read
 ## What Is Included in the Pass Your Texas Contractor Exam Courses? A Step-by-Step Guide to What You’ll Get
 
 Preparing for your Texas contractor exam can feel like navigating a maze, but the Pass Your Texas Contractor Exam prep courses make the journey straightforward and manageable. These courses bundle everything needed to pass your exam and launch your contracting career, focusing on three main pillars:
-](https://passyourtexascontractorexam.com/blog/included-pass-your-texas-contractor-exam-courses/) · [
-
-November 26, 2026 11 min read
-
-## Is There a Difference Between Preparing for a Statewide vs City-Specific Contractor Exam in Texas?
-
-Contractor licensing in Texas involves navigating two main types of exams: statewide specialty trade exams and city-specific contractor exams. Statewide exams, such as those for electrical or plumbing licenses, are regulated by the Texas Department of Licensing and Regulation (TDLR) or the Texas Sta
-](https://passyourtexascontractorexam.com/blog/statewide-vs-city-contractor-exam-prep-texas/)
+](https://passyourtexascontractorexam.com/blog/included-pass-your-texas-contractor-exam-courses/)
 
 ---
 
