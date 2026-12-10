@@ -1,7 +1,7 @@
 ---
 title: Best Study Materials for Texas City Contractor Exams | Cost
 url: https://passyourtexascontractorexam.com/blog/best-study-materials-city-contractor-exams-texas/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Texas Contractor Exam
 description: Discover the best study materials for city contractor exams in Houston and Dallas, including costs, content, and how to get the best value for your prep.
 ---
@@ -21,7 +21,7 @@ If you’re taking a city contractor exam in Texas, especially in Houston or Dal
 - Personalized support, exam application help, and business setup guidance add value but may raise costs.
 - Avoid hidden fees for printed code books or coaching by confirming exactly what’s included in the package.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What Study Materials Are Best for City Contractor Exams in Texas Cities Like Houston or Dallas? (Cost Guide)
 
@@ -149,6 +149,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+How to Use Plumbing Practice Tests to Pass Your
+
+December 10, 2026 10 min read
+
+## How to Use Plumbing Practice Tests to Pass Your Texas TSBPE Licensing Exam
+
+If you're gearing up to take the Texas plumbing licensing exam administered by the TSBPE, using plumbing practice tests is a great way to prepare. First, make sure you understand which plumbing license you’re aiming for, Tradesman Limited, Journeyman, or Master Plumber, because each has its own test
+](https://passyourtexascontractorexam.com/blog/using-plumbing-practice-tests-to-pass-texas-tsbpe-exam/) · [
 How to Prepare for Texas Air Conditioning & Refr
 
 December 7, 2026 8 min read
@@ -164,15 +172,7 @@ December 4, 2026 10 min read
 ## TSBPE Plumbing Exam Practice Tests: Your Ultimate Study Guide
 
 If you want to become a licensed plumber in Texas, passing the TSBPE plumbing exam is a must. This exam covers Texas plumbing codes from 2018: the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC). Candidates must be familiar with both codes because Texas law requires it. The exa
-](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/) · [
-What Is Included in the Pass Your Texas Contract
-
-December 2, 2026 8 min read
-
-## What Is Included in the Pass Your Texas Contractor Exam Courses? A Step-by-Step Guide to What You’ll Get
-
-Preparing for your Texas contractor exam can feel like navigating a maze, but the Pass Your Texas Contractor Exam prep courses make the journey straightforward and manageable. These courses bundle everything needed to pass your exam and launch your contracting career, focusing on three main pillars:
-](https://passyourtexascontractorexam.com/blog/included-pass-your-texas-contractor-exam-courses/)
+](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/)
 
 ---
 
