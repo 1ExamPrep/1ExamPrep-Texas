@@ -192,17 +192,6 @@ Passing an ICC contractor/trades exam is typically one part of a larger registra
 
 Shift to timed practice. Focus on your highest-weight topics, run scenario-style drills, and rehearse fast lookups for definitions, permit triggers, and erection/maintenance responsibilities. The goal is to strengthen speed, accuracy, and pacing—not to cram new material at the last minute.
 
-## How does the San Antonio Billboard Operator (975Y) exam work?
-
-The San Antonio Billboard Operator (975Y) exam is set by a Texas city or by TDLR rather than by a statewide contractor board. The city or agency approves you, then the exam is scheduled with ICC or PSI.
-
-- ICC exam 975 has 70 questions in 3 hours, is open book and costs $115.
-- It is written to the San Antonio sign code and billboard ordinance, plus Chapter 10 building-related codes.
-- Texas does not license general contractors at the state level; the Texas Residential Construction Commission was abolished in 2009.
-- Cities set their own registration rules, and some, such as San Antonio, require an ICC exam for certain trades.
-- San Antonio sign operators need a passing ICC exam, a $45,000 bond and $1,000,000 in general liability insurance.
-- Texas code enforcement officers register with TDLR after the TEEX course and a closed-book PSI exam that costs $50.
-
 ## Other San Antonio Billboard Operator (975Y) options
 
 No other option is listed for this license yet.

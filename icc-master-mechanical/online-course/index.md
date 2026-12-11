@@ -65,15 +65,6 @@ Use the online course structure to tailor your prep to your individual learning 
 
 **Wyoming: **Casper, Cheyenne
 
-## How does the ICC National Standard Master Mechanical exam work?
-
-The ICC National Standard Master Mechanical exam is a national exam. It is listed here for jurisdictions that use it; Texas state trade licenses have their own exams.
-
-- ICC National Standard and NASCLA exams are national exams, used by cities, counties and other states that do not write their own.
-- Texas licenses electricians and air conditioning contractors through TDLR and plumbers through TSBPE, so these exams are mainly for work outside the state system.
-- ICC exams are open book for most categories, and the ICC bulletin for the exam lists the references allowed.
-- Check with the city or state that issues your license which exam and code edition it accepts before you order.
-
 ## Other ICC National Standard Master Mechanical options
 
 [**Online Exam Prep Course (any state)** ICC G29 National Standard Master Mechanical Exam Prep [Onlin… $195](https://passyourtexascontractorexam.com/icc-master-mechanical/online-course-2/) [Compare every ICC National Standard Master Mechanical package →](https://passyourtexascontractorexam.com/icc-master-mechanical/) [Choose a different license →](https://passyourtexascontractorexam.com/)

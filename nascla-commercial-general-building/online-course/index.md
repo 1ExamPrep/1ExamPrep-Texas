@@ -93,15 +93,6 @@ Some states do require contractors to pass a separate “Business and Law Exam�
 
 *All products and company names are trademarksTM or registered ® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.*
 
-## How does the NASCLA Commercial General Building Contractor exam work?
-
-The NASCLA Commercial General Building Contractor exam is a national exam. It is listed here for jurisdictions that use it; Texas state trade licenses have their own exams.
-
-- ICC National Standard and NASCLA exams are national exams, used by cities, counties and other states that do not write their own.
-- Texas licenses electricians and air conditioning contractors through TDLR and plumbers through TSBPE, so these exams are mainly for work outside the state system.
-- ICC exams are open book for most categories, and the ICC bulletin for the exam lists the references allowed.
-- Check with the city or state that issues your license which exam and code edition it accepts before you order.
-
 ## Other NASCLA Commercial General Building Contractor options
 
 No other option is listed for this license yet.

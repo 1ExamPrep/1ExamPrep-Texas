@@ -215,15 +215,6 @@ No. This service is for corporation or LLC filing registration formation setup. 
 
 No. Approval is controlled by the Texas Secretary of State. This service helps prepare and organize the formation filing, but it does not guarantee approval, processing time, future licensing approval, bank approval, tax results, or any government decision.
 
-## How does the License Application and Business Setup Services exam work?
-
-The License Application and Business Setup Services help covers the paperwork side of a Texas license, which every new contracting business goes through whatever its trade.
-
-- A Texas LLC or corporation is formed with a certificate of formation at the Secretary of State, which costs $300.
-- An Electrical Contractor license costs $110 and needs a Master Electrician plus $300,000 per occurrence liability insurance.
-- An ACR contractor license costs $115, with insurance of $300,000 per occurrence for Class A and $100,000 for Class B.
-- Neither license has a business and law exam in Texas; the trade exam is the only test.
-
 ## Other License Application and Business Setup Services options
 
 [**Licensing Service** Texas Contractor License Application Service $495](https://passyourtexascontractorexam.com/licensing-services/licensing-service-2/) · [**Licensing Service** Texas Contractor Application Processing & Business Formation… $990](https://passyourtexascontractorexam.com/licensing-services/licensing-service/) [Compare every License Application and Business Setup Services package →](https://passyourtexascontractorexam.com/licensing-services/) [Choose a different license →](https://passyourtexascontractorexam.com/)

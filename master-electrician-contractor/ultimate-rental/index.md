@@ -283,17 +283,6 @@ No. The Texas Master Electrician license is an individual credential. The Texas 
 
 Focus on services, feeders, branch circuits, wiring methods, grounding and bonding, equipment, motors, generators, controls, special installations, renewable-energy technologies, electrical calculations, and efficient navigation of the 2026 NEC.
 
-## How does the Master Electrician and Electrical Contractor exam work?
-
-The Master Electrician and Electrical Contractor exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The Electrical Contractor license costs $110 a year and needs liability insurance of $300,000 per occurrence and $600,000 aggregate.
-- There is no business or law exam for a Texas electrical contractor; the master electrician's PSI exam is the test.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Master Electrician and Electrical Contractor options
 
 [**Online Exam Prep Course** Texas Master Electrical Contractor - Online Exam Prep $295](https://passyourtexascontractorexam.com/master-electrician-contractor/online-course/) · [**Book Package** Texas Master Electrical Contractor Book Package $165](https://passyourtexascontractorexam.com/master-electrician-contractor/book-package/) · [**Highlighted and Tabbed Books** Texas Master Electrical Contractor - Highlighted and Tabbed … $345](https://passyourtexascontractorexam.com/master-electrician-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Texas Master Electrical Contractor Books & Course Rental $640](https://passyourtexascontractorexam.com/master-electrician-contractor/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Texas Master Electrical Contrac… $1,815](https://passyourtexascontractorexam.com/master-electrician-contractor/the-1-package/) [Compare every Master Electrician and Electrical Contractor package →](https://passyourtexascontractorexam.com/master-electrician-contractor/) [Choose a different license →](https://passyourtexascontractorexam.com/)

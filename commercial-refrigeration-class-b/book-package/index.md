@@ -280,17 +280,6 @@ The standard licensing pathway requires at least **48 months of qualifying pract
 Focus on HVACR systems and design, controls, equipment requirements, piping, service, refrigeration components, refrigeration principles, safety, testing, air distribution, current mechanical and fuel-gas codes, and Texas contractor laws and rules.
  Current TDLR materials confirm the Commercial Refrigeration B examination, the 100-question topic blueprint, the Class B capacity limits, and the September 1, 2026 transition to the 2024 code editions. ([Texas Licensing and Regulation][1])
 
-## How does the ACR Contractor Class B, Commercial Refrigeration exam work?
-
-The ACR Contractor Class B, Commercial Refrigeration exam is a TDLR license exam given by PSI. You apply to TDLR with proof of experience, then schedule the open-book exam with PSI.
-
-- The PSI exam has 100 items in 170 minutes and costs $60.
-- Class B insurance minimums are $100,000 per occurrence and $200,000 aggregate.
-- TDLR licenses air conditioning and refrigeration contractors in two classes: Class B up to 25 tons cooling and 1.5 million BTU per hour heating, and Class A with no limit.
-- A contractor needs 48 months of practical experience in the last 72 months, and the application fee is $115.
-- PSI gives the exams, and they are open book; since September 1, 2026 they reference the 2024 IMC, UMC and IFGC.
-- Contractors complete 8 hours of continuing education each year, including 1 hour of Texas law and rules.
-
 ## Other ACR Contractor Class B, Commercial Refrigeration options
 
 No other option is listed for this license yet.

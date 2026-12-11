@@ -285,17 +285,6 @@ No. Experience under the Journeyman Lineman Electrician license does not count t
 
 Focus on electrical equipment, services, separately derived systems, electrical theory, controls, disconnecting means, feeders, grounding and bonding, motors, generators, wiring methods, and efficient navigation of the 2026 NEC.
 
-## How does the Journeyman Lineman exam work?
-
-The Journeyman Lineman exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 40 scored items in 120 minutes and costs $61.
-- The TDLR application fee is $30.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Journeyman Lineman options
 
 [**Online Exam Prep Course** Texas Journeyman Lineman Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/journeyman-lineman/online-course/) · [**Book Package** Texas Journeyman Lineman Electrician Book Package $165](https://passyourtexascontractorexam.com/journeyman-lineman/book-package/) · [**Highlighted and Tabbed Books** Texas Journeyman Lineman Electrician - Highlighted and Tabbe… $345](https://passyourtexascontractorexam.com/journeyman-lineman/highlighted-tabbed/) · [**Ultimate Rental Package** Texas Journeyman Lineman Electrician Ultimate Exam Prep Rent… $1,065](https://passyourtexascontractorexam.com/journeyman-lineman/ultimate-rental/) [Compare every Journeyman Lineman package →](https://passyourtexascontractorexam.com/journeyman-lineman/) [Choose a different license →](https://passyourtexascontractorexam.com/)

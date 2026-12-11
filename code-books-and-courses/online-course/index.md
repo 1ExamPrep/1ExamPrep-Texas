@@ -169,15 +169,6 @@ Bob Messing is a Florida State certified electrical contractor and NCCER certifi
 
 ### **For questions, please call 954-210-3030**
 
-## How does the Code Books, Courses and Practice Tests exam work?
-
-The Code Books, Courses and Practice Tests items are references and short courses that sit beside the exam prep for any license on this site.
-
-- Texas electrical exams have used the 2026 NEC since September 1, 2026, so buy the 2026 edition for a Texas electrical exam.
-- PSI allows the publisher's permanent index tabs in the NEC, plus highlighting and notes made before the exam.
-- Texas plumbing exams are closed book, so plumbing code books are for studying, not for the exam room.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other Code Books, Courses and Practice Tests options
 
 [**Online Practice Exams (any state)** Online Practice Exam for Code of Federal Regulations, (OSHA)… $59.95](https://passyourtexascontractorexam.com/code-books-and-courses/online-practice-exams-3/) · [**Online Practice Exams (any state)** Online Course Review to the International Plumbing Code (IPC… $79.99](https://passyourtexascontractorexam.com/code-books-and-courses/online-practice-exams-2/) · [**Online Practice Exams (any state)** Online Course Review to the International Building Code (IBC… $125](https://passyourtexascontractorexam.com/code-books-and-courses/online-practice-exams/) · [**Code Book (any state)** Calculations for Electrical Exam 2014 NEC $49.95](https://passyourtexascontractorexam.com/code-books-and-courses/code-book-2014/) [Compare every Code Books, Courses and Practice Tests package →](https://passyourtexascontractorexam.com/code-books-and-courses/) [Choose a different license →](https://passyourtexascontractorexam.com/)

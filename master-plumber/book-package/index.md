@@ -232,17 +232,6 @@ Texas Master Plumbers must complete **six hours of approved continuing professio
 
 Focus on plumbing-code rules, water heaters, commercial and residential drainage and venting, water distribution, fuel gas, pipe sizing, plumbing mathematics, system design, Texas law and rules, accessibility, safety, and closed-book recall practice.
 
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Texas State Board of Plumbing Examiners. You apply to TSBPE, then take the written exam at Pearson VUE and, where required, the practical in Austin or Waco.
-
-- The master exam is written only, 360 minutes plus a 30-minute break, and costs $128.50 at Pearson VUE.
-- TSBPE charges a $25 processing fee and $75 for the license.
-- The Texas State Board of Plumbing Examiners (TSBPE) licenses plumbers, not TDLR, and Pearson VUE gives the computer exams.
-- The written exams are closed book: no books, papers or references are allowed in the room, so what you study is what you have.
-- Journeyman and tradesman candidates also take a hands-on practical, held only in Austin and Waco.
-- The current handbook points to the 2018 IPC with the 2018 IFGC, or the 2018 UPC; a move to the 2021 codes was proposed in July 2026.
-
 ## Other Master Plumber options
 
 No other option is listed for this license yet.

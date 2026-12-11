@@ -320,17 +320,6 @@ No. The Residential Wireman credential has a residentially focused scope and is 
 
 Focus on residential services, branch circuits, electrical equipment, wiring methods, feeders, grounding and bonding, dwelling calculations, GFCI and AFCI protection, special installations, renewable energy technologies, and efficient navigation of the 2026 NEC.
 
-## How does the Residential Wireman exam work?
-
-The Residential Wireman exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 80 scored items in 240 minutes and costs $64.
-- The TDLR application fee is $20.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Residential Wireman options
 
 [**Online Exam Prep Course** Texas Residential Wireman Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/residential-wireman/online-course/) · [**Book Package** Texas Residential Wireman Electrician Book Package $165](https://passyourtexascontractorexam.com/residential-wireman/book-package/) · [**Highlighted and Tabbed Books** Texas Residential Wireman Electrician - Highlighted and Tabb… $345](https://passyourtexascontractorexam.com/residential-wireman/highlighted-tabbed/) · [**Books and Courses Rental** Texas Residential Wireman Electrician Books & Course Rental $640](https://passyourtexascontractorexam.com/residential-wireman/rental-package/) · [**Ultimate Rental Package** Texas Residential Wireman Electrician Ultimate Exam Prep Ren… $1,065](https://passyourtexascontractorexam.com/residential-wireman/ultimate-rental/) [Compare every Residential Wireman package →](https://passyourtexascontractorexam.com/residential-wireman/) [Choose a different license →](https://passyourtexascontractorexam.com/)

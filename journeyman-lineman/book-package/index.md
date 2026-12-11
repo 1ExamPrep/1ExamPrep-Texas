@@ -257,17 +257,6 @@ The examination is administered through **PSI** for the Texas Department of Lice
 
 Focus on electrical equipment and devices, services and service equipment, definitions and electrical theory, disconnecting means, control devices, feeders, grounding and bonding, transformers, motors, generators, conductors, and efficient navigation of the 2026 NEC.
 
-## How does the Journeyman Lineman exam work?
-
-The Journeyman Lineman exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 40 scored items in 120 minutes and costs $61.
-- The TDLR application fee is $30.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Journeyman Lineman options
 
 [**Online Exam Prep Course** Texas Journeyman Lineman Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/journeyman-lineman/online-course/) · [**Highlighted and Tabbed Books** Texas Journeyman Lineman Electrician - Highlighted and Tabbe… $345](https://passyourtexascontractorexam.com/journeyman-lineman/highlighted-tabbed/) · [**Books and Courses Rental** Texas Journeyman Lineman Electrician Books & Course Rental $640](https://passyourtexascontractorexam.com/journeyman-lineman/rental-package/) · [**Ultimate Rental Package** Texas Journeyman Lineman Electrician Ultimate Exam Prep Rent… $1,065](https://passyourtexascontractorexam.com/journeyman-lineman/ultimate-rental/) [Compare every Journeyman Lineman package →](https://passyourtexascontractorexam.com/journeyman-lineman/) [Choose a different license →](https://passyourtexascontractorexam.com/)

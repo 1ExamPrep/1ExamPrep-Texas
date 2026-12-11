@@ -69,15 +69,6 @@ Use the online course structure to tailor your prep to your individual learning 
 
 **Examination Outline **- This examination is OPEN BOOK
 
-## How does the ICC National Standard Master Plumber exam work?
-
-The ICC National Standard Master Plumber exam is a national exam. It is listed here for jurisdictions that use it; Texas state trade licenses have their own exams.
-
-- ICC National Standard and NASCLA exams are national exams, used by cities, counties and other states that do not write their own.
-- Texas licenses electricians and air conditioning contractors through TDLR and plumbers through TSBPE, so these exams are mainly for work outside the state system.
-- ICC exams are open book for most categories, and the ICC bulletin for the exam lists the references allowed.
-- Check with the city or state that issues your license which exam and code edition it accepts before you order.
-
 ## Other ICC National Standard Master Plumber options
 
 [**Exam Prep Package (any state)** ICC F24 National Standard Master Plumber Exam Prep Package $290](https://passyourtexascontractorexam.com/icc-master-plumber/exam-prep-package/) [Compare every ICC National Standard Master Plumber package →](https://passyourtexascontractorexam.com/icc-master-plumber/) [Choose a different license →](https://passyourtexascontractorexam.com/)

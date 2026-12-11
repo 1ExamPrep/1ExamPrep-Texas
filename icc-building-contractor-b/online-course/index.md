@@ -63,15 +63,6 @@ Use the online course structure to tailor your prep to your individual learning 
 
 **Examination Outline **- This examination is OPEN BOOK
 
-## How does the ICC Building Contractor (B) exam work?
-
-The ICC Building Contractor (B) exam is a national exam. It is listed here for jurisdictions that use it; Texas state trade licenses have their own exams.
-
-- ICC National Standard and NASCLA exams are national exams, used by cities, counties and other states that do not write their own.
-- Texas licenses electricians and air conditioning contractors through TDLR and plumbers through TSBPE, so these exams are mainly for work outside the state system.
-- ICC exams are open book for most categories, and the ICC bulletin for the exam lists the references allowed.
-- Check with the city or state that issues your license which exam and code edition it accepts before you order.
-
 ## Other ICC Building Contractor (B) options
 
 [**Online Exam Prep Course (any state)** ICC G12 National Standard Building Contractor (B) Exam Prep … $250](https://passyourtexascontractorexam.com/icc-building-contractor-b/online-course-2/) · [**Exam Prep Package (any state)** ICC F12 National Standard Building Contractor (B) Exam Prep … $698](https://passyourtexascontractorexam.com/icc-building-contractor-b/exam-prep-package/) · [**Exam Prep Package (any state)** ICC G12 National Standard Building Contractor (B) Exam Prep … $698](https://passyourtexascontractorexam.com/icc-building-contractor-b/exam-prep-package-2/) [Compare every ICC Building Contractor (B) package →](https://passyourtexascontractorexam.com/icc-building-contractor-b/) [Choose a different license →](https://passyourtexascontractorexam.com/)

@@ -220,15 +220,6 @@ No exam prep course can guarantee a passing result. Performance depends on prepa
 
 This course is intended for experienced electrical professionals preparing for the NASCLA Master Unlimited Electrical Contractor examination and seeking organized review of technical, safety, management, business, energy, and code-navigation subjects.
 
-## How does the NASCLA Electrical Exams exam work?
-
-The NASCLA Electrical Exams exam is a national exam. It is listed here for jurisdictions that use it; Texas state trade licenses have their own exams.
-
-- ICC National Standard and NASCLA exams are national exams, used by cities, counties and other states that do not write their own.
-- Texas licenses electricians and air conditioning contractors through TDLR and plumbers through TSBPE, so these exams are mainly for work outside the state system.
-- ICC exams are open book for most categories, and the ICC bulletin for the exam lists the references allowed.
-- Check with the city or state that issues your license which exam and code edition it accepts before you order.
-
 ## Other NASCLA Electrical Exams options
 
 [**Online Exam Prep Course (any state)** NASCLA Residential Electrical - Online Exam Prep Course $350](https://passyourtexascontractorexam.com/nascla-electrical/online-course-3/) · [**Online Exam Prep Course (any state)** NASCLA Journeyman Electrician Exam - Online Exam Prep Course $395](https://passyourtexascontractorexam.com/nascla-electrical/online-course/) [Compare every NASCLA Electrical Exams package →](https://passyourtexascontractorexam.com/nascla-electrical/) [Choose a different license →](https://passyourtexascontractorexam.com/)

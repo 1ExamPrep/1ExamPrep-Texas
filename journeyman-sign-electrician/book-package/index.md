@@ -250,17 +250,6 @@ The examination is administered through **PSI** for the Texas Department of Lice
 
 Focus on Article 600, sign branch circuits, disconnects, grounding and bonding, conductors, services, feeders, wiring methods, outdoor installations, transformers, controls, electrical equipment, calculations, and efficient navigation of the 2026 NEC.
 
-## How does the Journeyman Sign Electrician exam work?
-
-The Journeyman Sign Electrician exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 80 scored items in 240 minutes and costs $64.
-- The TDLR application fee is $30.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Journeyman Sign Electrician options
 
 [**Online Exam Prep Course** Texas Journeyman Sign Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/journeyman-sign-electrician/online-course/) · [**Highlighted and Tabbed Books** Texas Journeyman Sign Electrician - Highlighted and Tabbed B… $345](https://passyourtexascontractorexam.com/journeyman-sign-electrician/highlighted-tabbed/) · [**Books and Courses Rental** Texas Journeyman Sign Electrician Books & Course Rental $640](https://passyourtexascontractorexam.com/journeyman-sign-electrician/rental-package/) · [**Ultimate Rental Package** Texas Journeyman Sign Electrician Ultimate Exam Prep Rental … $1,065](https://passyourtexascontractorexam.com/journeyman-sign-electrician/ultimate-rental/) [Compare every Journeyman Sign Electrician package →](https://passyourtexascontractorexam.com/journeyman-sign-electrician/) [Choose a different license →](https://passyourtexascontractorexam.com/)

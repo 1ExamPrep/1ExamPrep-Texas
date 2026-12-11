@@ -518,15 +518,6 @@ Authority: 40 U.S.C. 3701 et seq.; 29 U.S.C. 653, 655, 657; Secretary of Laborâ
 
 |highlighted-and-tabbed-osha-construction-standards-regulations-29-cfr-1926-july-2016-highlighted-and-tabbed| Code of Federal Regulations, (OSHA) 29 Part 1926, 2017 (Revised July 1, 2017)
 
-## How does the Code Books, Courses and Practice Tests exam work?
-
-The Code Books, Courses and Practice Tests items are references and short courses that sit beside the exam prep for any license on this site.
-
-- Texas electrical exams have used the 2026 NEC since September 1, 2026, so buy the 2026 edition for a Texas electrical exam.
-- PSI allows the publisher's permanent index tabs in the NEC, plus highlighting and notes made before the exam.
-- Texas plumbing exams are closed book, so plumbing code books are for studying, not for the exam room.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other Code Books, Courses and Practice Tests options
 
 [**Online Practice Exams (any state)** Online Course Review to the International Plumbing Code (IPC… $79.99](https://passyourtexascontractorexam.com/code-books-and-courses/online-practice-exams-2/) · [**Online Practice Exams (any state)** Online Course Review to the International Building Code (IBC… $125](https://passyourtexascontractorexam.com/code-books-and-courses/online-practice-exams/) · [**Online Exam Prep Course (any state)** National Electrical Code Webinar - Complete Series [Parts 1 … $395](https://passyourtexascontractorexam.com/code-books-and-courses/online-course/) · [**Code Book (any state)** Calculations for Electrical Exam 2014 NEC $49.95](https://passyourtexascontractorexam.com/code-books-and-courses/code-book-2014/) [Compare every Code Books, Courses and Practice Tests package →](https://passyourtexascontractorexam.com/code-books-and-courses/) [Choose a different license →](https://passyourtexascontractorexam.com/)

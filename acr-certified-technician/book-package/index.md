@@ -252,17 +252,6 @@ Focus on refrigeration principles, HVACR components, controls, electrical system
 
 Pass Your Texas Contractor Exam helps candidates combine technical HVACR study with organized code and reference navigation. The package supports preparation across refrigeration, controls, mechanical systems, gas requirements, safety, Texas regulations, troubleshooting, and practical technician knowledge.
 
-## How does the Certified Air Conditioning and Refrigeration Technician exam work?
-
-The Certified Air Conditioning and Refrigeration Technician exam is a TDLR license exam given by PSI. You apply to TDLR with proof of experience, then schedule the open-book exam with PSI.
-
-- The PSI exam has 60 scored items in 112 minutes and costs $60.
-- The TDLR application fee is $50 and the applicant must be at least 18.
-- TDLR licenses air conditioning and refrigeration contractors in two classes: Class B up to 25 tons cooling and 1.5 million BTU per hour heating, and Class A with no limit.
-- A contractor needs 48 months of practical experience in the last 72 months, and the application fee is $115.
-- PSI gives the exams, and they are open book; since September 1, 2026 they reference the 2024 IMC, UMC and IFGC.
-- Contractors complete 8 hours of continuing education each year, including 1 hour of Texas law and rules.
-
 ## Other Certified Air Conditioning and Refrigeration Technician options
 
 No other option is listed for this license yet.

@@ -280,17 +280,6 @@ No. Experience gained as a Residential Appliance Installer does not count toward
 
 Focus on appliance installations, pools, spas, fountains, GFCI protection, grounding and bonding, wiring methods, electrical equipment, motors, controls, calculations, and efficient navigation of the 2026 NEC.
 
-## How does the Residential Appliance Installer exam work?
-
-The Residential Appliance Installer exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 80 scored items in 240 minutes and costs $64.
-- The license needs no continuing education, and the TDLR application fee is $30.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Residential Appliance Installer options
 
 [**Online Exam Prep Course** Texas Residential Appliance Installer - Online Exam Prep $295](https://passyourtexascontractorexam.com/residential-appliance-installer/online-course/) · [**Book Package** Texas Residential Appliance Installer Book Package $165](https://passyourtexascontractorexam.com/residential-appliance-installer/book-package/) · [**Highlighted and Tabbed Books** Texas Residential Appliance Installer - Highlighted and Tabb… $345](https://passyourtexascontractorexam.com/residential-appliance-installer/highlighted-tabbed/) · [**Ultimate Rental Package** Texas Residential Appliance Installer Ultimate Exam Prep Ren… $1,065](https://passyourtexascontractorexam.com/residential-appliance-installer/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Texas Residential Appliance Ins… $1,815](https://passyourtexascontractorexam.com/residential-appliance-installer/the-1-package/) [Compare every Residential Appliance Installer package →](https://passyourtexascontractorexam.com/residential-appliance-installer/) [Choose a different license →](https://passyourtexascontractorexam.com/)

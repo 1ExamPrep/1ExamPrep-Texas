@@ -236,17 +236,6 @@ The examination is administered through **PSI** for the Texas Department of Lice
 
 No. They are separate Texas electrician credentials. The Maintenance Electrician license specifically authorizes electrical maintenance work within the scope established by Texas law while working under the required supervision.
 
-## How does the Maintenance Electrician exam work?
-
-The Maintenance Electrician exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 60 scored items in 180 minutes and costs $64.
-- The TDLR application fee is $20.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Maintenance Electrician options
 
 [**Online Exam Prep Course** Texas Maintenance Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/maintenance-electrician/online-course/) · [**Highlighted and Tabbed Books** Texas Maintenance Electrician - Highlighted and Tabbed Book … $345](https://passyourtexascontractorexam.com/maintenance-electrician/highlighted-tabbed/) · [**Books and Courses Rental** Texas Maintenance Electrician Books & Course Rental $640](https://passyourtexascontractorexam.com/maintenance-electrician/rental-package/) · [**Ultimate Rental Package** Texas Maintenance Electrician Ultimate Exam Prep Rental Pack… $1,065](https://passyourtexascontractorexam.com/maintenance-electrician/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Texas Maintenance Electrician E… $1,815](https://passyourtexascontractorexam.com/maintenance-electrician/the-1-package/) [Compare every Maintenance Electrician package →](https://passyourtexascontractorexam.com/maintenance-electrician/) [Choose a different license →](https://passyourtexascontractorexam.com/)

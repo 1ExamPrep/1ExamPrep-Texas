@@ -216,17 +216,6 @@ Important study references include the 2018 International Plumbing Code and 2018
 
 Focus on residential drainage, venting, water distribution, fixtures, traps, water heaters, fuel gas, piping materials, plumbing calculations, installation errors, and hands-on plumbing skills. Because the written exam is closed book, practice recalling important requirements without consulting the code during every question.
 
-## How does the Tradesman Plumber-Limited exam work?
-
-The Tradesman Plumber-Limited license comes from the Texas State Board of Plumbing Examiners. You apply to TSBPE, then take the written exam at Pearson VUE and, where required, the practical in Austin or Waco.
-
-- The written exam has 85 items in 120 minutes and costs $68.50; the practical has 6 items in 240 minutes.
-- TSBPE charges $36 to apply for the exam and $35 for the license.
-- The Texas State Board of Plumbing Examiners (TSBPE) licenses plumbers, not TDLR, and Pearson VUE gives the computer exams.
-- The written exams are closed book: no books, papers or references are allowed in the room, so what you study is what you have.
-- Journeyman and tradesman candidates also take a hands-on practical, held only in Austin and Waco.
-- The current handbook points to the 2018 IPC with the 2018 IFGC, or the 2018 UPC; a move to the 2021 codes was proposed in July 2026.
-
 ## Other Tradesman Plumber-Limited options
 
 No other option is listed for this license yet.

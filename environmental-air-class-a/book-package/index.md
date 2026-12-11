@@ -266,17 +266,6 @@ These references support preparation for load calculations, duct-system design, 
 Focus on air distribution, equipment requirements and design, service, testing, HVAC systems, refrigeration principles, combustion air, controls, ventilation, venting, Texas laws and rules, and efficient navigation of the approved reference books.
  Current exam format, open-book rules, and the September 1, 2026 transition to the 2024 mechanical and fuel-gas codes are supported by the current TDLR/PSI candidate information. ([Texas Licensing and Regulation][1])
 
-## How does the ACR Contractor Class A, Environmental Air exam work?
-
-The ACR Contractor Class A, Environmental Air exam is a TDLR license exam given by PSI. You apply to TDLR with proof of experience, then schedule the open-book exam with PSI.
-
-- The PSI exam has 120 items in 230 minutes and costs $74.
-- References include the 2024 IMC, UMC and IFGC, ACCA Manuals J, D and S, and Modern Refrigeration and Air Conditioning, 22nd edition.
-- TDLR licenses air conditioning and refrigeration contractors in two classes: Class B up to 25 tons cooling and 1.5 million BTU per hour heating, and Class A with no limit.
-- A contractor needs 48 months of practical experience in the last 72 months, and the application fee is $115.
-- PSI gives the exams, and they are open book; since September 1, 2026 they reference the 2024 IMC, UMC and IFGC.
-- Contractors complete 8 hours of continuing education each year, including 1 hour of Texas law and rules.
-
 ## Other ACR Contractor Class A, Environmental Air options
 
 No other option is listed for this license yet.

@@ -249,17 +249,6 @@ Yes. Texas Journeyman Industrial Electricians must complete **four hours of appr
 
 Focus on industrial wiring methods, motors, generators, electrical safety, grounding and bonding, hazardous locations, branch circuits, electrical equipment, services, feeders, disconnecting means, and efficient navigation of the 2026 NEC.
 
-## How does the Journeyman Industrial Electrician exam work?
-
-The Journeyman Industrial Electrician exam is a TDLR license exam given by PSI. TDLR approves your application first, then you schedule with PSI and have one year from the application date to pass.
-
-- The PSI exam has 60 scored items in 180 minutes and costs $64.
-- The TDLR application fee is $30.
-- TDLR licenses Texas electricians, and PSI gives every exam with a 70 percent passing score on each portion.
-- Since September 1, 2026, the exams are written to the 2026 National Electrical Code, the edition Texas adopted on July 28, 2026.
-- The exams are open book: bring a soft-bound NEC, highlighted and noted before the exam, with only the publisher's permanent index tabs. Homemade and other tabs are not allowed.
-- Licenses renew every year with 4 hours of continuing education covering the NEC, Texas electrician law and rules, and NFPA 70E.
-
 ## Other Journeyman Industrial Electrician options
 
 [**Online Exam Prep Course** Texas Journeyman Industrial Electrician - Online Exam Prep $295](https://passyourtexascontractorexam.com/journeyman-industrial-electrician/online-course/) · [**Highlighted and Tabbed Books** Texas Journeyman Industrial Electrician - Highlighted and Ta… $345](https://passyourtexascontractorexam.com/journeyman-industrial-electrician/highlighted-tabbed/) · [**Books and Courses Rental** Texas Journeyman Industrial Electrician Books & Course Renta… $640](https://passyourtexascontractorexam.com/journeyman-industrial-electrician/rental-package/) · [**Ultimate Rental Package** Texas Journeyman Industrial Electrician Ultimate Exam Prep R… $1,065](https://passyourtexascontractorexam.com/journeyman-industrial-electrician/ultimate-rental/) [Compare every Journeyman Industrial Electrician package →](https://passyourtexascontractorexam.com/journeyman-industrial-electrician/) [Choose a different license →](https://passyourtexascontractorexam.com/)

@@ -154,15 +154,6 @@ No. This product provides the exam book package. Exam registration, certificatio
 
 Students should study the 2021 International Green Construction Code by chapter, practice finding sections quickly, review major green building topics, and use timed reference lookup practice to build open book exam confidence.
 
-## How does the Dallas Commercial Green Construction Professional exam work?
-
-The Dallas Commercial Green Construction Professional exam is set by a Texas city or by TDLR rather than by a statewide contractor board. The city or agency approves you, then the exam is scheduled with ICC or PSI.
-
-- Texas does not license general contractors at the state level; the Texas Residential Construction Commission was abolished in 2009.
-- Cities set their own registration rules, and some, such as San Antonio, require an ICC exam for certain trades.
-- San Antonio sign operators need a passing ICC exam, a $45,000 bond and $1,000,000 in general liability insurance.
-- Texas code enforcement officers register with TDLR after the TEEX course and a closed-book PSI exam that costs $50.
-
 ## Other Dallas Commercial Green Construction Professional options
 
 No other option is listed for this license yet.

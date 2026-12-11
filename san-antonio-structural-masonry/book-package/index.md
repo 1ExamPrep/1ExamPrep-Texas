@@ -168,15 +168,6 @@ No. This product provides the exam book package. Exam registration, credential a
 
 Students should study by topic, practice finding answers in the correct reference, review material standards, and use timed lookup practice to build open book exam speed and confidence.
 
-## How does the San Antonio Structural Masonry (84CY) exam work?
-
-The San Antonio Structural Masonry (84CY) exam is set by a Texas city or by TDLR rather than by a statewide contractor board. The city or agency approves you, then the exam is scheduled with ICC or PSI.
-
-- Texas does not license general contractors at the state level; the Texas Residential Construction Commission was abolished in 2009.
-- Cities set their own registration rules, and some, such as San Antonio, require an ICC exam for certain trades.
-- San Antonio sign operators need a passing ICC exam, a $45,000 bond and $1,000,000 in general liability insurance.
-- Texas code enforcement officers register with TDLR after the TEEX course and a closed-book PSI exam that costs $50.
-
 ## Other San Antonio Structural Masonry (84CY) options
 
 No other option is listed for this license yet.

@@ -206,17 +206,6 @@ Shift your focus toward timed navigation drills and practice-style review. Spend
 
 Passing the exam is typically part of a broader local process handled by the jurisdiction. Additional registration steps and administrative requirements may apply beyond the exam itself.
 
-## How does the San Antonio Commercial Sign Operator (974Y) exam work?
-
-The San Antonio Commercial Sign Operator (974Y) exam is set by a Texas city or by TDLR rather than by a statewide contractor board. The city or agency approves you, then the exam is scheduled with ICC or PSI.
-
-- ICC exam 974 has 70 questions in 3 hours, is open book and costs $115.
-- It is written to the City of San Antonio sign code, Chapter 28.
-- Texas does not license general contractors at the state level; the Texas Residential Construction Commission was abolished in 2009.
-- Cities set their own registration rules, and some, such as San Antonio, require an ICC exam for certain trades.
-- San Antonio sign operators need a passing ICC exam, a $45,000 bond and $1,000,000 in general liability insurance.
-- Texas code enforcement officers register with TDLR after the TEEX course and a closed-book PSI exam that costs $50.
-
 ## Other San Antonio Commercial Sign Operator (974Y) options
 
 No other option is listed for this license yet.
