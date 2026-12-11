@@ -1,7 +1,7 @@
 ---
 title: Journeyman Electrician Study Guide + Calculations + NEC
 url: https://passyourtexascontractorexam.com/journeyman-electrician/study-guide-calculations-nec-2026/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Texas Contractor Exam
 description: Study Guide + Calculations + NEC for the Texas Journeyman Electrician exam: the study guide, the calculations guide and the National Electrical Code.
 ---
@@ -27,7 +27,7 @@ $279.95 (was $315) Save 11% [Buy now, go to checkout](https://1examprep.com/cart
 - The PSI exam has two portions: 59 NEC knowledge items in 130 minutes and 26 calculation items in 110 minutes.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Study Guide + Calculations + NEC include?
 
@@ -226,7 +226,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [TDLR: 2026 NEC adopted for September 1, 2026](https://content.govdelivery.com/accounts/TXDLR/bulletins/422bc69)
 - [TDLR electrician continuing education](https://www.tdlr.texas.gov/electricians/elecce.htm)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
