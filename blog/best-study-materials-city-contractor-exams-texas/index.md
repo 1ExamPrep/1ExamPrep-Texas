@@ -1,7 +1,7 @@
 ---
 title: Best Study Materials for Texas City Contractor Exams | Cost
 url: https://passyourtexascontractorexam.com/blog/best-study-materials-city-contractor-exams-texas/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your Texas Contractor Exam
 description: Discover the best study materials for city contractor exams in Houston and Dallas, including costs, content, and how to get the best value for your prep.
 ---
@@ -21,7 +21,7 @@ If you’re taking a city contractor exam in Texas, especially in Houston or Dal
 - Personalized support, exam application help, and business setup guidance add value but may raise costs.
 - Avoid hidden fees for printed code books or coaching by confirming exactly what’s included in the package.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What Study Materials Are Best for City Contractor Exams in Texas Cities Like Houston or Dallas? (Cost Guide)
 
@@ -149,6 +149,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+TSBPE Plumbing Contractor Exam Content: What You
+
+December 15, 2026 9 min read
+
+## TSBPE Plumbing Contractor Exam Content: What You Need to Know for Texas Licensing
+
+If you’re aiming to become a licensed plumbing contractor in Texas, the TSBPE Plumbing Contractor Exam is a key hurdle to cross. This exam ensures that you understand the plumbing codes, safety standards, practical skills, and state laws necessary to perform plumbing work safely and legally. It has
+](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-contractor-exam-content/) · [
 How to Use Plumbing Practice Tests to Pass Your
 
 December 10, 2026 10 min read
@@ -164,15 +172,7 @@ December 7, 2026 8 min read
 ## How to Prepare for Texas Air Conditioning & Refrigeration Practice Tests Like a Pro
 
 Getting ready to take the Texas Air Conditioning & Refrigeration Contractor exam requires focused preparation. This exam, administered by the Texas Department of Licensing and Regulation (TDLR), offers two license classes: Class A for large-scale equipment projects and Class B for smaller systems. K
-](https://passyourtexascontractorexam.com/blog/texas-air-conditioning-refrigeration-practice-tests/) · [
-TSBPE Plumbing Exam Practice Tests: Your Ultimat
-
-December 4, 2026 10 min read
-
-## TSBPE Plumbing Exam Practice Tests: Your Ultimate Study Guide
-
-If you want to become a licensed plumber in Texas, passing the TSBPE plumbing exam is a must. This exam covers Texas plumbing codes from 2018: the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC). Candidates must be familiar with both codes because Texas law requires it. The exa
-](https://passyourtexascontractorexam.com/blog/tsbpe-plumbing-exam-practice-tests/)
+](https://passyourtexascontractorexam.com/blog/texas-air-conditioning-refrigeration-practice-tests/)
 
 ---
 
