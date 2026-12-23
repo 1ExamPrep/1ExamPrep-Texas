@@ -1,7 +1,7 @@
 ---
 title: Texas Contractor License: 15 Common Questions Answered
 url: https://passyourtexascontractorexam.com/blog/texas-contractor-license-questions-answered/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your Texas Contractor Exam
 description: Does Texas require a contractor license? Costs, exams, hours, open-book rules and renewals for Texas electrical, plumbing and A/C licenses, answered.
 ---
@@ -22,7 +22,7 @@ Texas has no state general contractor license, but electricians, plumbers and A/
 - Electrical and A/C exams are open book; Texas plumbing written exams are closed book.
 - An Electrical Contractor license costs $110 and needs a Master Electrician plus $300,000 per occurrence liability insurance.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 Texas does not license general contractors at the state level, so most builders need no state license at all. Electricians, plumbers and air conditioning contractors do: TDLR licenses electrical and A/C work and tests at PSI, while the Texas State Board of Plumbing Examiners (TSBPE) licenses plumbers. The answers below cover the 15 questions Texans search most.
 
@@ -158,6 +158,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+Texas Contractor Exam Authority and Regulatory B
+
+December 23, 2026 10 min read
+
+## Texas Contractor Exam Authority and Regulatory Bodies: Your Step-by-Step Guide
+
+Texas contractor licensing involves several key authorities you need to know about before preparing for your exam. For statewide electrician and related trades licensing, the Texas Department of Licensing and Regulation (TDLR) sets the standards, creates exams, and issues licenses. For plumbing cont
+](https://passyourtexascontractorexam.com/blog/texas-contractor-exam-authority-regulatory-bodies/) · [
 TSBPE Plumbing Contractor Exam Content: What You
 
 December 15, 2026 9 min read
@@ -173,15 +181,7 @@ December 10, 2026 10 min read
 ## How to Use Plumbing Practice Tests to Pass Your Texas TSBPE Licensing Exam
 
 If you're gearing up to take the Texas plumbing licensing exam administered by the TSBPE, using plumbing practice tests is a great way to prepare. First, make sure you understand which plumbing license you’re aiming for, Tradesman Limited, Journeyman, or Master Plumber, because each has its own test
-](https://passyourtexascontractorexam.com/blog/using-plumbing-practice-tests-to-pass-texas-tsbpe-exam/) · [
-How to Prepare for Texas Air Conditioning & Refr
-
-December 7, 2026 8 min read
-
-## How to Prepare for Texas Air Conditioning & Refrigeration Practice Tests Like a Pro
-
-Getting ready to take the Texas Air Conditioning & Refrigeration Contractor exam requires focused preparation. This exam, administered by the Texas Department of Licensing and Regulation (TDLR), offers two license classes: Class A for large-scale equipment projects and Class B for smaller systems. K
-](https://passyourtexascontractorexam.com/blog/texas-air-conditioning-refrigeration-practice-tests/)
+](https://passyourtexascontractorexam.com/blog/using-plumbing-practice-tests-to-pass-texas-tsbpe-exam/)
 
 ---
 

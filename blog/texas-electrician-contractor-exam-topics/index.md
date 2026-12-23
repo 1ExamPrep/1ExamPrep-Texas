@@ -1,7 +1,7 @@
 ---
 title: Texas Electrician Contractor Exam Topics and Best Prep Options
 url: https://passyourtexascontractorexam.com/blog/texas-electrician-contractor-exam-topics/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your Texas Contractor Exam
 description: If you’re aiming to become a licensed electrician contractor in Texas, understanding the exam topics is vital. The Texas Electrician Contractor exam tests.
 ---
@@ -21,7 +21,7 @@ If you’re aiming to become a licensed electrician contractor in Texas, underst
 - Pass Your Texas Contractor Exam offers Texas-specific, updated study materials plus licensing and business setup guidance.
 - Other online prep sites and free resources lack Texas code focus and comprehensive exam coverage.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## Texas Electrician Contractor Exam Topics: Pass Your Texas Contractor Exam vs Other Prep Options
 
@@ -130,6 +130,14 @@ Exam prep for 40 Texas electrician, plumbing, A/C and city licenses.
 ## Keep reading
 
 [
+Texas Contractor Exam Authority and Regulatory B
+
+December 23, 2026 10 min read
+
+## Texas Contractor Exam Authority and Regulatory Bodies: Your Step-by-Step Guide
+
+Texas contractor licensing involves several key authorities you need to know about before preparing for your exam. For statewide electrician and related trades licensing, the Texas Department of Licensing and Regulation (TDLR) sets the standards, creates exams, and issues licenses. For plumbing cont
+](https://passyourtexascontractorexam.com/blog/texas-contractor-exam-authority-regulatory-bodies/) · [
 TSBPE Plumbing Contractor Exam Content: What You
 
 December 15, 2026 9 min read
@@ -145,15 +153,7 @@ December 10, 2026 10 min read
 ## How to Use Plumbing Practice Tests to Pass Your Texas TSBPE Licensing Exam
 
 If you're gearing up to take the Texas plumbing licensing exam administered by the TSBPE, using plumbing practice tests is a great way to prepare. First, make sure you understand which plumbing license you’re aiming for, Tradesman Limited, Journeyman, or Master Plumber, because each has its own test
-](https://passyourtexascontractorexam.com/blog/using-plumbing-practice-tests-to-pass-texas-tsbpe-exam/) · [
-How to Prepare for Texas Air Conditioning & Refr
-
-December 7, 2026 8 min read
-
-## How to Prepare for Texas Air Conditioning & Refrigeration Practice Tests Like a Pro
-
-Getting ready to take the Texas Air Conditioning & Refrigeration Contractor exam requires focused preparation. This exam, administered by the Texas Department of Licensing and Regulation (TDLR), offers two license classes: Class A for large-scale equipment projects and Class B for smaller systems. K
-](https://passyourtexascontractorexam.com/blog/texas-air-conditioning-refrigeration-practice-tests/)
+](https://passyourtexascontractorexam.com/blog/using-plumbing-practice-tests-to-pass-texas-tsbpe-exam/)
 
 ---
 

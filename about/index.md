@@ -1,7 +1,7 @@
 ---
 title: About Pass Your Texas Contractor Exam
 url: https://passyourtexascontractorexam.com/about/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your Texas Contractor Exam
 description: Who runs Pass Your Texas Contractor Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---
